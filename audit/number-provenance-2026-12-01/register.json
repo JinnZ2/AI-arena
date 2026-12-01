@@ -1,0 +1,302 @@
+{
+ "summary": {
+  "repo": "JinnZ2/AI-arena",
+  "base_commit": "b9922359478a078584bac3c91475ef1d78a06913",
+  "date": "2026-12-01",
+  "scanner": "numcheck.py (copy in JinnZ2/Living-Intelligence-Database audit/number-provenance-2026-12-01)",
+  "status": "PROPOSED",
+  "counts": {
+   "UNSOURCED": 12
+  },
+  "kind_hint_counts": {
+   "DESIGN_OR_EXAMPLE": 12
+  },
+  "computed_output_excluded": {
+   "values": 0,
+   "files": 0
+  },
+  "values_edited": 0,
+  "efficiency_scope_missing": 0,
+  "slots_added_2026_12_01": [
+   "boundary",
+   "environment_window"
+  ]
+ },
+ "rows": [
+  {
+   "id": "NP-001",
+   "file": "scenarios/scen_03_brain_drain.json",
+   "json_path": "agents.Agent_Alpha_Linear.confidence",
+   "value": 0.78,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-002",
+   "file": "scenarios/scen_03_brain_drain.json",
+   "json_path": "agents.Agent_Beta_HSP.confidence",
+   "value": 0.74,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-003",
+   "file": "scenarios/scen_04_supply_chain.json",
+   "json_path": "parameters.geopolitical_risk_index",
+   "value": 0.72,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-004",
+   "file": "scenarios/scen_04_supply_chain.json",
+   "json_path": "agents.Agent_Alpha_Linear.confidence",
+   "value": 0.85,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-005",
+   "file": "scenarios/scen_04_supply_chain.json",
+   "json_path": "agents.Agent_Beta_HSP.confidence",
+   "value": 0.69,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-006",
+   "file": "scenarios/scen_05_ai_compute_race.json",
+   "json_path": "parameters.gpu_depreciation_rate",
+   "value": 0.4,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-007",
+   "file": "scenarios/scen_05_ai_compute_race.json",
+   "json_path": "parameters.energy_cost_growth_rate",
+   "value": 0.15,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-008",
+   "file": "scenarios/scen_05_ai_compute_race.json",
+   "json_path": "agents.Agent_Alpha_Linear.confidence",
+   "value": 0.76,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-009",
+   "file": "scenarios/scen_05_ai_compute_race.json",
+   "json_path": "agents.Agent_Beta_HSP.confidence",
+   "value": 0.67,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-010",
+   "file": "scenarios/scen_02_tech_debt.json",
+   "json_path": "parameters.technical_debt_ratio",
+   "value": 0.35,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-011",
+   "file": "scenarios/scen_02_tech_debt.json",
+   "json_path": "agents.Agent_Alpha_Linear.confidence",
+   "value": 0.82,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-012",
+   "file": "scenarios/scen_02_tech_debt.json",
+   "json_path": "agents.Agent_Beta_HSP.confidence",
+   "value": 0.71,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "DESIGN_OR_EXAMPLE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  }
+ ],
+ "computed_output_files": {}
+}
