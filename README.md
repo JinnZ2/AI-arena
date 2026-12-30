@@ -233,6 +233,10 @@ Its final local MIT/explicit-CC0 scope statement records the earlier licensing
 layout; it does not alter the current root [LICENSE](LICENSE).
 
 
+## Link back to Rosetta-Shape-Core
+
+[How this repo connects to Rosetta-Shape-Core](ROSETTA_LINK.md). PROPOSED, 2026-12-29.
+
 <!-- independent-audit-project-v0.1 -->
 ## Independent audit project
 
